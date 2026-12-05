@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T12:50:31.000Z
-modified: 2026-12-05T14:37:09.983Z
+modified: 2026-12-05T14:50:02.335Z
 ---
 
 
@@ -29,28 +29,3 @@ https://velog.io/@hihajeong/%EC%A0%95%EA%B7%9C%ED%99%94-%EC%A0%95%EB%A6%AC-Regul
 
 딥러닝에서의 Regularization : Weight Decay, Batch Normalization, Early Stopping
 https://mvje.tistory.com/80
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

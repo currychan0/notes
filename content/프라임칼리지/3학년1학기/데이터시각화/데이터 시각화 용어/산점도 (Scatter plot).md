@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-03-27T13:35:40.000Z
-modified: 2026-12-05T14:37:09.954Z
+modified: 2026-12-05T14:50:02.277Z
 tags:
   - 산점도
 ---
@@ -32,34 +32,5 @@ https://www.jmp.com/ko_kr/statistics-knowledge-portal/exploratory-data-analysis/
 
 
 
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-
 
 ---
-
-
-
-

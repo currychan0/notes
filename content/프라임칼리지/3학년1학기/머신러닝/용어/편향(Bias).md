@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T13:59:02.000Z
-modified: 2026-12-05T14:37:10.009Z
+modified: 2026-12-05T14:50:02.383Z
 ---
 
 
@@ -23,38 +23,3 @@ w를 구하기 위해, w에 대해 손실함수를 미분한 식을 0으로 둡�
 
 마지막줄은 w_0를 다른 항들로 나타낸 것입니다. 즉, ‘편향(w_0)이 훈련집합의 타겟변수들 평균(t̅)과 기
 저함숫값 평균의 가중합 차이를 보상한다’는 것을 알려줍니다.
-
-
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

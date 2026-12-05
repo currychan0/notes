@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T09:50:09.000Z
-modified: 2026-12-05T14:37:10.002Z
+modified: 2026-12-05T14:50:02.375Z
 ---
 
 
@@ -64,28 +64,3 @@ w를 찾는게 포인트 (w는 미지수)
 https://junpyopark.github.io/bayes/
 
 https://angeloyeo.github.io/2020/01/09/Bayes_rule.html
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

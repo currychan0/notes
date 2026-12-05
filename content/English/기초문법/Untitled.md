@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2026-02-24T15:38:48.125Z
-modified: 2026-12-05T14:37:10.050Z
+modified: 2026-12-05T14:50:02.505Z
 ---
 
 
@@ -20,40 +20,3 @@ modified: 2026-12-05T14:37:10.050Z
 | B: I had to <font color="#9bbb59">stop in phases</font>. I realized after I wasn't depressed anymore.                                                           | B: <font color="#9bbb59">단계적으로 끊어야</font> 했어. 우울증에서 벗어난 후에야 알게 됐지.                                           |
 | C: You're still a <font color="#9bbb59">young lady</font>. We are in a <font color="#9bbb59">trying era</font>.                                                 | C: 당신은 여전히 <font color="#9bbb59">젊은 분</font>이에요. 우린 <font color="#9bbb59">도전하는 시대(시기)</font>에 있잖아요.          |
 | C: You have to <font color="#9bbb59">focus on what makes you happy</font>.                                                                                      | C: <font color="#9bbb59">당신을 행복하게 만드는 것에 집중</font>해야 해요.                                                     |
-
-
-
-
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

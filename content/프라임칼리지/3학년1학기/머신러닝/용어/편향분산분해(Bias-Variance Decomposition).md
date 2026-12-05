@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T14:18:51.000Z
-modified: 2026-12-05T14:37:09.999Z
+modified: 2026-12-05T14:50:02.372Z
 tags:
   - 편향분산트레이드오프
 ---
@@ -54,29 +54,3 @@ https://youtu.be/mZwszY3kQBg?si=fybrBzauV2FP6wmH
 https://sungkee-book.tistory.com/6
 
 https://ko.wikipedia.org/wiki/%ED%8E%B8%ED%96%A5-%EB%B6%84%EC%82%B0_%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C%EC%98%A4%ED%94%84
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

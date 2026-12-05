@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-03-29T01:09:20.000Z
-modified: 2026-12-05T14:37:09.956Z
+modified: 2026-12-05T14:50:02.281Z
 tags:
   - 데이터시각화
   - 웨버의법칙
@@ -22,30 +22,3 @@ tags:
 ## 🌐References
 
 https://ko.wikipedia.org/wiki/%EB%B2%A0%EB%B2%84-%ED%8E%98%ED%9E%88%EB%84%88%EC%9D%98_%EB%B2%95%EC%B9%99
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

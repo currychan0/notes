@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-03-29T00:30:24.000Z
-modified: 2026-12-05T14:37:09.953Z
+modified: 2026-12-05T14:50:02.276Z
 ---
 
 
@@ -16,30 +16,3 @@ modified: 2026-12-05T14:37:09.953Z
 ## 🌐References
 
 https://mathbang.net/72#gsc.tab=0
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

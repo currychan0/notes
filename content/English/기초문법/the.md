@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-11-18T13:48:53.000Z
-modified: 2026-12-05T14:37:10.052Z
+modified: 2026-12-05T14:50:02.508Z
 ---
 
 
@@ -31,46 +31,3 @@ modified: 2026-12-05T14:37:10.052Z
 
 - 모음 앞: **디** (소리가 연결되도록!)
 - 자음 앞: **더** (일반적 형태).
-
-
-
-
-
-
-
-
-
-
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

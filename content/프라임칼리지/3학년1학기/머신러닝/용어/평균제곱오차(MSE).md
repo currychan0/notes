@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T13:23:15.000Z
-modified: 2026-12-05T14:37:09.995Z
+modified: 2026-12-05T14:50:02.366Z
 ---
 
 
@@ -26,30 +26,3 @@ modified: 2026-12-05T14:37:09.995Z
 
 평균제곱오차(MSE) 손실 함수
 https://velog.io/@joon10266/%ED%8F%89%EA%B7%A0%EC%A0%9C%EA%B3%B1%EC%98%A4%EC%B0%A8MSE-%EC%86%90%EC%8B%A4-%ED%95%A8%EC%88%98
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

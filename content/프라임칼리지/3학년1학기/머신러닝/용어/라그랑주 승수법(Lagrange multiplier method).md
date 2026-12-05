@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T14:10:47.000Z
-modified: 2026-12-05T14:37:09.994Z
+modified: 2026-12-05T14:50:02.363Z
 tags:
   - 라그랑주승수법
   - 나블라
@@ -91,28 +91,3 @@ https://velog.io/@nochesita/%EC%B5%9C%EC%A0%81%ED%99%94%EC%9D%B4%EB%A1%A0-%EB%9D
 
 라그랑지함수 쉽게 이해하기
 https://economia.tistory.com/2
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

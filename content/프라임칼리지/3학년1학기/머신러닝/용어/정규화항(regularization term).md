@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T14:04:43.000Z
-modified: 2026-12-05T14:37:09.990Z
+modified: 2026-12-05T14:50:02.353Z
 ---
 
 
@@ -26,42 +26,3 @@ regularization term을 말함. normalization(정규화)와 혼동하기 쉽기 �
 
 여기서 람다는 정규화항의 계수로서 그때그때 실험적으로 결과를 보고 조절합니다. 정답은 없고 우리
 가 얻고자 하는 모델의 특성을 이를 통해 정해줄 수 있습니다. q=1일때는 lasso라는 이름이 있습니다.
-
-
-
-
-
-
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

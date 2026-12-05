@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T13:45:37.000Z
-modified: 2026-12-05T14:37:09.992Z
+modified: 2026-12-05T14:50:02.360Z
 ---
 
 
@@ -39,30 +39,3 @@ https://velog.io/@hellojun12/Likelihood%EA%B0%80%EB%8A%A5%EB%8F%84%ED%95%A8%EC%8
 
 위키 가능도
 https://ko.wikipedia.org/wiki/%EA%B0%80%EB%8A%A5%EB%8F%84
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

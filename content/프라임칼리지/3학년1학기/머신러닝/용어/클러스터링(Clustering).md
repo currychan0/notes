@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T09:37:19.000Z
-modified: 2026-12-05T14:37:10.016Z
+modified: 2026-12-05T14:50:02.395Z
 ---
 
 
@@ -24,30 +24,3 @@ Clustering is a machine learning technique used to group data points into cluste
 ## 🌐References
 
 https://seungbeomdo.tistory.com/35
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

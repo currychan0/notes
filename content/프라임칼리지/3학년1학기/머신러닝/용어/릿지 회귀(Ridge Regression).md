@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T09:43:18.000Z
-modified: 2026-12-05T14:37:09.968Z
+modified: 2026-12-05T14:50:02.311Z
 ---
 
 
@@ -25,30 +25,3 @@ modified: 2026-12-05T14:37:09.968Z
 ## 🌐References
 
 https://velog.io/@citizenyves/Ridge-Regression
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

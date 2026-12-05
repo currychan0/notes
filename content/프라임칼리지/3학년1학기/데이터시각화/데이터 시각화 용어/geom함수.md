@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-03T12:28:44.000Z
-modified: 2026-12-05T14:37:09.955Z
+modified: 2026-12-05T14:50:02.279Z
 tags:
   - geom
   - geom함수
@@ -22,37 +22,3 @@ tags:
 
 
 # geom_
-
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

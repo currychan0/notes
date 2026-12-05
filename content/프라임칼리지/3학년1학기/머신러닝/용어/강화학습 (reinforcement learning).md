@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T09:13:23.000Z
-modified: 2026-12-05T14:37:10.012Z
+modified: 2026-12-05T14:50:02.388Z
 ---
 
 
@@ -11,37 +11,3 @@ modified: 2026-12-05T14:37:10.012Z
 ![[Capture/Pasted image 20240313223811.png]]
 ![[Capture/Reinforcement-Learning-in-ML-TV.webp]]
 ![[Capture/Pasted image 20240413120228.png]]
-
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T10:31:20.000Z
-modified: 2026-12-05T14:37:09.989Z
+modified: 2026-12-05T14:50:02.350Z
 ---
 
 
@@ -27,36 +27,3 @@ tags:
 따라서, 확률의 곱의 법칙은 독립적인 사건의 발생 확률을 계산할 때 사용되며, 확률의 합의 법칙은 서로 배타적인 사건의 발생 확률을 계산할 때 사용됩니다.
 
 간단히 말하면, 확률의 곱의 법칙은 두 사건이 동시에 발생할 확률을 계산하는 것이며, 확률의 합의 법칙은 두 사건 중 하나라도 발생할 확률을 계산하는 것입니다.
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-03-27T13:30:55.000Z
-modified: 2026-12-05T14:37:09.951Z
+modified: 2026-12-05T14:50:02.274Z
 ---
 
 
@@ -15,30 +15,3 @@ modified: 2026-12-05T14:37:09.951Z
 ## 🌐References
 
 https://bioinformaticsandme.tistory.com/245
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T09:13:03.000Z
-modified: 2026-12-05T14:37:09.973Z
+modified: 2026-12-05T14:50:02.317Z
 ---
 
 
@@ -10,34 +10,3 @@ $y$가 명시적으로 주어지지 않습니다. 대표적으로 [[클러스터
 
 ![[Capture/Pasted image 20240313223811.png]]
 ![[Capture/Unsupervised-Learning.webp]]
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

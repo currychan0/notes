@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T13:35:53.000Z
-modified: 2026-12-05T14:37:10.004Z
+modified: 2026-12-05T14:50:02.377Z
 tags:
   - 기댓값
   - 표준오차
@@ -29,30 +29,3 @@ tags:
 
 확률과정과 확률오차
 https://blog.naver.com/modernyoon/221575402246
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

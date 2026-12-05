@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-14T02:31:09.000Z
-modified: 2026-12-05T14:37:09.985Z
+modified: 2026-12-05T14:50:02.340Z
 ---
 
 
@@ -28,28 +28,3 @@ https://roytravel.tistory.com/89
 
 쉽게 알아보는 공학이야기 15 – 최적화
 https://news.samsungdisplay.com/21209
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

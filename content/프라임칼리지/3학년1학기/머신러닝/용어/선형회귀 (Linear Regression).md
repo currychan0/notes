@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T14:13:59.000Z
-modified: 2026-12-05T14:37:09.991Z
+modified: 2026-12-05T14:50:02.358Z
 ---
 
 
@@ -152,30 +152,3 @@ plt.show()
 
 다변수 타겟스칼라함수 개요
 https://www.youtube.com/watch?app=desktop&v=ZRhwi2dRCB0&ab_channel=unofamoncho
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

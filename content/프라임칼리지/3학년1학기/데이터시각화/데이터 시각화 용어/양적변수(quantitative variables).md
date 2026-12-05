@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-03-29T00:26:06.000Z
-modified: 2026-12-05T14:37:09.963Z
+modified: 2026-12-05T14:50:02.290Z
 tags:
   - 양적변수
   - 연속형변수
@@ -21,30 +21,3 @@ tags:
 ## 🌐References
 
 http://contents.kocw.or.kr/KOCW/document/2014/wonkwang/leejeongmi/1.pdf
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

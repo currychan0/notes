@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-14T03:50:13.000Z
-modified: 2026-12-05T14:37:10.015Z
+modified: 2026-12-05T14:50:02.393Z
 ---
 
 
@@ -42,28 +42,3 @@ modified: 2026-12-05T14:37:10.015Z
 https://namu.wiki/w/%EB%8B%A4%EB%B3%80%EC%88%98%ED%95%A8%EC%88%98
 
 https://ko.wikipedia.org/wiki/%EB%8B%A4%EB%B3%80%EC%88%98_%ED%95%A8%EC%88%98
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

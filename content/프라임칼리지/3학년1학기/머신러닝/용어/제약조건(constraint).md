@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-14T03:27:18.000Z
-modified: 2026-12-05T14:37:10.018Z
+modified: 2026-12-05T14:50:02.397Z
 tags:
   - 제약조건
   - 개체무결성
@@ -26,29 +26,3 @@ tags:
 
 
 https://velog.io/@luna001631/DB-%EC%A0%9C%EC%95%BD%EC%A1%B0%EA%B1%B4constraints
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

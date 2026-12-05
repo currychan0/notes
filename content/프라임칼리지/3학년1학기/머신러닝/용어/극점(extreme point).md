@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T13:29:04.000Z
-modified: 2026-12-05T14:37:09.980Z
+modified: 2026-12-05T14:50:02.330Z
 ---
 
 
@@ -26,29 +26,3 @@ https://namu.wiki/w/%EA%B7%B9%EC%A0%90
 
 위키피디아 극점
 https://ko.wikipedia.org/wiki/%EA%B7%B9%EC%A0%90_(%EA%B8%B0%ED%95%98%ED%95%99)
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

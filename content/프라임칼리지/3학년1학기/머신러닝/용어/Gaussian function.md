@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-06T12:39:08.000Z
-modified: 2026-12-05T14:37:09.987Z
+modified: 2026-12-05T14:50:02.347Z
 tags:
   - 머신러닝
   - 베이즈정리
@@ -254,29 +254,3 @@ https://recipesds.tistory.com/entry/%EA%B0%80%EC%9A%B0%EC%8B%9C%EC%95%88Gaussian
 
 정규분포(나무위키)
 https://namu.wiki/w/%EC%A0%95%EA%B7%9C%EB%B6%84%ED%8F%AC
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

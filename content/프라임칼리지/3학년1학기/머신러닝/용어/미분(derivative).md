@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T13:30:58.000Z
-modified: 2026-12-05T14:37:09.978Z
+modified: 2026-12-05T14:50:02.326Z
 ---
 
 
@@ -30,28 +30,3 @@ https://namu.wiki/w/%EB%AF%B8%EB%B6%84
 
 미적분이란 무엇인가
 https://m.blog.naver.com/junhyuk7272/222897926452
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

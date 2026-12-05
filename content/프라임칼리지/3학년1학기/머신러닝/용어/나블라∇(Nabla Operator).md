@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-14T04:31:23.000Z
-modified: 2026-12-05T14:37:09.984Z
+modified: 2026-12-05T14:50:02.337Z
 ---
 
 
@@ -28,29 +28,3 @@ https://namu.wiki/w/%EB%82%98%EB%B8%94%EB%9D%BC
 
 https://xoft.tistory.com/71
 <iframe src="https://xoft.tistory.com/71" allow="fullscreen" allowfullscreen="" style="height: 100%; width: 100%; aspect-ratio: 1 / 1;"></iframe>
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

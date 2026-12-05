@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-03-29T02:27:27.000Z
-modified: 2026-12-05T14:37:09.964Z
+modified: 2026-12-05T14:50:02.293Z
 tags:
   - 데이터시각화
 ---
@@ -39,36 +39,3 @@ ggplot() 함수 안에 데이터프레임 이름을 넣으면 된다
 
 ---
 [[층(Layer)]]
-
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

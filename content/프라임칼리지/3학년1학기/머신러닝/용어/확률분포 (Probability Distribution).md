@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T12:46:22.000Z
-modified: 2026-12-05T14:37:10.010Z
+modified: 2026-12-05T14:50:02.385Z
 ---
 
 
@@ -24,29 +24,3 @@ modified: 2026-12-05T14:37:10.010Z
 
 
 https://blog.naver.com/nilsine11202/221378790554
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

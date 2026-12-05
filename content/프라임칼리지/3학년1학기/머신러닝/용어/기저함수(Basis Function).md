@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-13T12:59:43.000Z
-modified: 2026-12-05T14:37:09.981Z
+modified: 2026-12-05T14:50:02.332Z
 ---
 
 
@@ -31,30 +31,3 @@ https://ko.wikipedia.org/wiki/%EA%B8%B0%EC%A0%80_%ED%95%A8%EC%88%98
 
 Linear Basis Function Models
 https://norman3.github.io/prml/docs/chapter03/1.html
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

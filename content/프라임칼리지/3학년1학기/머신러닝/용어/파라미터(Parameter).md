@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-14T03:31:18.000Z
-modified: 2026-12-05T14:37:09.996Z
+modified: 2026-12-05T14:50:02.369Z
 tags:
   - 매개변수
   - 파라미터
@@ -37,30 +37,3 @@ ${\displaystyle f:R->R^{2}}$
 ## 🌐References
 
 https://ko.wikipedia.org/wiki/%EB%A7%A4%EA%B0%9C%EB%B3%80%EC%88%98
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-

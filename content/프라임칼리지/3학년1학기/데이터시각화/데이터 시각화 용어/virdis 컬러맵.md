@@ -1,7 +1,7 @@
 ---
 publish: true
 created: 2024-04-03T12:56:11.000Z
-modified: 2026-12-05T14:37:09.957Z
+modified: 2026-12-05T14:50:02.282Z
 tags:
   - 데이터시각화
   - ggplot
@@ -21,35 +21,3 @@ e + scale_color_viridis_c(option="A")
 e + scale_color_viridis_c(option="E")
 
 ![[Capture/K-20240403-215822502.webp]]
-
----
-## 🌐References
-
-
-
-
----
-
-```dataview
-
-table without ID file.link AS BackLinks
-
-FROM [[]]
-
-WHERE file != this.file
-
-SORT file.created ASC
-
-```
-```dataview
-
-TABLE without ID file.link AS OutLinks
-
-FROM outgoing([[]])
-
-SORT file.created ASC
-
-```
-
-
-
